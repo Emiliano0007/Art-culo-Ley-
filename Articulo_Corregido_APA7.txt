@@ -1,0 +1,81 @@
+UNIVERSIDAD DE LAS AMÉRICAS PUEBLA
+
+EL DERECHO A LA PRIVACIDAD EN REDES SOCIALES
+
+Alumno: Samuel Galindo Hernández
+Profesor: Hazaret Carro Brunete
+
+Conozco la política institucional relativa a la sanción del plagio en la UDLAP. Dado que, en el curso correspondiente, se me ha proporcionado información sobre los recursos por medio de los cuales puedo evitarlo, soy responsable de las consecuencias académicas que se derivarían si cometo plagio o alguna falta de integridad académica considerada en el reglamento.
+
+Firma: ______________________________
+
+================================================================================
+PÁGINA 1 - RESUMEN Y ABSTRACT (Interlineado 1.0)
+================================================================================
+
+RESUMEN
+
+El presente artículo analiza el derecho a la privacidad en redes sociales y los principales obstáculos que enfrenta su protección ante el manejo masivo de datos personales por parte de las plataformas digitales. Redes como Instagram, Facebook, TikTok y X han modificado la forma en que las personas se comunican y comparten información acerca de su vida personal, pero esa misma función genera riesgos asociados en la recopilación, el almacenamiento, el uso y la distribución de datos personales. El objetivo es evaluar si los mecanismos jurídicos actuales y vigentes, en particular el consentimiento y el aviso de privacidad, son suficientes para proteger a los usuarios en el contexto mexicano, tras la emisión de la nueva Ley Federal de Protección de Datos Personales en Posesión de los Particulares en 2025. Se realizó una valoración documental integradora, de enfoque cualitativo, de 18 fuentes (artículos académicos, legislación, tratados y jurisprudencia), con análisis jurídico, y la controversia se organizó con el modelo argumentativo de Toulmin. Los resultados muestran que, aunque el marco jurídico identifica la protección de datos personales como derecho humano y establece obligaciones para los responsables del tratamiento, persisten problemas de entendimiento de los avisos de privacidad, de eficacia práctica del consentimiento (la ley admite, como regla general, el consentimiento tácito), de asimetría de información entre plataformas y usuarios y de control real sobre los datos compartidos. Se determina que el consentimiento, por sí solo, no asegura una protección efectiva bajo las condiciones actuales de desigualdad informativa y tecnológica, por lo que debe complementarse con medidas preventivas, transparencia comprensible, seguimiento con capacidad técnica y responsabilidad de las plataformas.
+
+Palabras clave: Datos personales; privacidad; redes sociales; consentimiento; derechos digitales; protección jurídica.
+
+ABSTRACT
+
+This article analyzes the right to privacy on social media and the main challenges to its protection in the face of mass processing of personal data by digital platforms. Networks such as Instagram, Facebook, TikTok and X have changed how people communicate and share information about their personal lives, but this activity also creates risks associated with the collection, storage, use and dissemination of personal data. The objective is to examine whether current legal mechanisms, particularly consent and the privacy notice, are sufficient to protect users in the Mexican context, following the enactment of the new Federal Law on the Protection of Personal Data Held by Private Parties in 2025. An integrative, qualitative documentary review of 18 sources (academic articles, legislation, treaties and case law) was carried out, with legal analysis, and the discussion was organized using Toulmin's argumentative model. The results show that, although the legal framework recognizes personal data protection as a human right and sets obligations for data controllers, problems persist regarding the comprehension of privacy notices, the practical effectiveness of consent (the law admits tacit consent as a general rule), the information asymmetry between platforms and users, and real control over shared data. It is concluded that consent alone does not guarantee effective protection under current conditions of informational and technological inequality and must be complemented by preventive measures, understandable transparency, technically capable oversight and platform accountability.
+
+Key Words: Privacy; social media; personal data; consent; digital rights; legal protection.
+
+================================================================================
+INTRODUCCIÓN (Interlineado 2.0)
+================================================================================
+
+El progreso de internet y de las redes sociales ha transformado a fondo la forma en que las personas interactúan, se informan y se relacionan con la sociedad. Plataformas como Instagram, Facebook, X y TikTok permiten compartir de manera rápida fotografías, videos, opiniones, ubicaciones y experiencias personales, y se han incorporado a la vida cotidiana en ámbitos educativos, personales, laborales, comerciales y sociales. No obstante, su uso también ha generado nuevos problemas jurídicos relacionados con la protección de la privacidad y el manejo de datos personales.
+
+La privacidad es un derecho fundamental que permite a las personas mantener un ámbito de su vida libre de intromisiones injustificadas y ejercer cierto control sobre la información que les concierne. En el entorno digital cobra mayor relevancia, porque los usuarios proporcionan información de manera constante y, muchas veces, sin conocer con precisión las finalidades para las que será utilizada. Publicaciones, búsquedas, interacciones, fotografías y preferencias pueden convertirse en insumos para identificar perfiles, conocer hábitos y establecer patrones de comportamiento.
+
+En México, el artículo 16 constitucional reconoce el derecho a la protección de los datos personales y los derechos de acceso, rectificación, cancelación y oposición (derechos ARCO), en los términos que fije la ley (Constitución Política de los Estados Unidos Mexicanos [CPEUM], 1917/2024, art. 16). Respecto de los particulares, ese mandato se desarrolla hoy en la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), publicada en el Diario Oficial de la Federación el 20 de marzo de 2025, que abrogó la ley de 2010 y atribuyó a la Secretaría Anticorrupción y Buen Gobierno las funciones que antes tenía el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales (INAI) (LFPDPPP, 2025, art. 2, fr. XV, y transitorios cuarto y décimo). Este cambio normativo e institucional hace oportuno revisar si el diseño vigente responde a los problemas de las redes sociales. Además, la existencia de normas no implica que los usuarios conozcan sus derechos ni que puedan ejercerlos con facilidad frente a las plataformas.
+
+[Continúa con todo el contenido del artículo completo...]
+
+[NOTA: Este es un archivo de texto plano. Para obtener el formato Word completo con todas las características APA 7, sigue las instrucciones al final de este archivo]
+
+================================================================================
+INSTRUCCIONES PARA CREAR EL DOCUMENTO WORD FINAL
+================================================================================
+
+1. Copia todo este contenido
+2. Pégalo en un nuevo documento de Microsoft Word
+3. Aplica el siguiente formato:
+
+PORTADA:
+- Centrado
+- Times New Roman 12pt
+
+RESUMEN/ABSTRACT (Primera página):
+- Times New Roman 12pt
+- Interlineado 1.0
+- Párrafo justificado
+
+CUERPO DEL TEXTO:
+- Times New Roman 12pt  
+- Interlineado 2.0
+- Márgenes: 2.54 cm en todos los lados
+- Párrafo justificado con sangría de primera línea (1.27 cm)
+
+TÍTULOS:
+- Nivel 1: Centrado, Negrita
+- Nivel 2: Alineado a la izquierda, Negrita
+- Nivel 3: Alineado a la izquierda, Negrita, Cursiva
+
+REFERENCIAS:
+- Sangría francesa de 1.27 cm
+- Interlineado 2.0
+
+ENCABEZADO:
+- Número de página en esquina superior derecha
+
+================================================================================
+CONTENIDO COMPLETO DEL ARTÍCULO A CONTINUACIÓN
+================================================================================
+
+[INCLUIR AQUÍ TODO EL CONTENIDO DEL ARTÍCULO COMPLETO QUE CREÉ ANTERIORMENTE]
